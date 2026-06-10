@@ -47,7 +47,7 @@ This Power BI dashboard analyzes Blinkit's sales performance, outlet operations,
 
 ## 📷 Dashboard Preview
 
-![Blinkit Dashboard](Dashboard.png)
+![Blinkit Dashboard](Result%20Image.png)
 
 ##  Conclusion
 The dashboard provides a comprehensive view of Blinkit's sales and operational performance, enabling stakeholders to make informed business decisions through interactive analytics.
